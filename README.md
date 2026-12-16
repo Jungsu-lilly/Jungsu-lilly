@@ -1,9 +1,3 @@
-## Hi there 👋
-
-#### BackEnd Developer
-#### 🌱 현재 운영중인 서비스 
-- 👉 [플리커](https://a.simple-sns.link)
-
 #### Contact Me
 <p>
     <a href="https://docs.google.com/document/d/1K71kFoUie0VUI7emIHL_YI5Bx-uESmHrGPiC6fMTn1Q/edit?usp=sharing" target="_blank">
